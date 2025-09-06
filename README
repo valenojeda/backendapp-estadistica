@@ -1,0 +1,18 @@
+Usar PM2 (administrador de procesos para Node.js)
+
+Arrancás tu app con:
+
+
+pm2 start index.js --name backend-fubb
+
+Así el proceso corre en segundo plano.
+
+Para detenerlo, podés usar:
+
+
+pm2 stop backend-fubb
+
+Para ver los procesos activos:
+
+
+pm2 list
